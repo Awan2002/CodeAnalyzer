@@ -1,0 +1,6 @@
+﻿services:
+  codeanalyzer:
+    image: codeanalyzer
+    build:
+      context: .
+      dockerfile: CodeAnalyzer/Dockerfile
